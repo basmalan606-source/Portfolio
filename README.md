@@ -72,10 +72,19 @@ The generated files will be available in the `dist` folder.
 
 ## Deployment
 
-The project is deployed using GitHub Pages through GitHub Actions.
+The project is deployed on two platforms:
 
+### 1. GitHub Pages
+The project is hosted using GitHub Pages, with GitHub Actions configured to automatically build and deploy the website whenever changes are pushed to the `main` branch.
+
+### 2. Vercel
+The project is also deployed on Vercel, which provides a live production version of the website and automatically redeploys the project when new changes are pushed to the connected GitHub repository.
 Every push to the `main` branch automatically triggers the deployment workflow.
 
+## Live Demo
+
+- **Vercel:** https://portfolio-rho-one-wh7ef8s862.vercel.app/
+- **GitHub Pages:** https://basmalan606-source.github.io/Portfolio/
 ## Author
 
 **Basmala Nasser Sayed Youssef**
